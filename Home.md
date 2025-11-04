@@ -1,1 +1,1 @@
-Welcome to the product-management-contents wiki!
+Welcome to the PM Praxis wiki!
